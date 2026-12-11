@@ -1,0 +1,409 @@
+[
+  {
+    "id": "wang2026codeworldmodel20",
+    "shortTitle": "Code World Model 2.0",
+    "title": "Code World Model 2.0: Towards Infinite Controllable Video Generation",
+    "authors": [
+      "Ruoyu Wang",
+      "Hao Zhong",
+      "Yanming Yang",
+      "Jiahao Tian",
+      "Lin Liu",
+      "Biao Gong",
+      "Guoshan Lu",
+      "Yiding Tian",
+      "Chunhua Shen",
+      "Zhenzhong Lan",
+      "Chi Zhang"
+    ],
+    "venue": {
+      "name": "arXiv",
+      "year": 2026
+    },
+    "status": "preprint",
+    "year": 2026,
+    "tldr": "Decouples world-state simulation from visual rendering via multi-granularity structural proxies, introducing Invoker-Render and Progressive Forcing—for the first time achieving drift-free, 30-minute real-time streaming gameplay generation.",
+    "arxivId": "2611.22925",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2611.22925",
+      "Code": "https://github.com/inclusionAI/CodeWorldModel",
+      "Project": "https://www.inclusion-ai.org/CodeWorldModel/",
+      "Model": "https://huggingface.co/inclusionAI/invoker-render-1.0"
+    },
+    "bibtex": "@misc{wang2026codeworldmodel20,\n  title         = {Code World Model 2.0: Towards Infinite Controllable Video Generation},\n  author        = {Ruoyu Wang and Hao Zhong and Yanming Yang and Jiahao Tian and Lin Liu and Biao Gong and Guoshan Lu and Yiding Tian and Chunhua Shen and Zhenzhong Lan and Chi Zhang},\n  year          = {2026},\n  eprint        = {2611.22925},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CV},\n  url           = {https://arxiv.org/abs/2611.22925}\n}"
+  },
+  {
+    "id": "zhong2026reasonmatch",
+    "shortTitle": "ReasonMatch",
+    "title": "Eliciting Complex Spatial Reasoning in MLLMs through Wide-Baseline Matching",
+    "authors": [
+      "Hao Zhong",
+      "Muzhi Zhu",
+      "Shenyan Zeng",
+      "Anzhou Li",
+      "Cong Chen",
+      "Hua Geng",
+      "Duochao Shi",
+      "Wentao Ye",
+      "Tao Lin",
+      "Hao Chen",
+      "Chunhua Shen"
+    ],
+    "venue": {
+      "name": "CVPR",
+      "year": 2026
+    },
+    "status": "peer-reviewed",
+    "role": "Poster",
+    "year": 2026,
+    "tldr": "Turns wide-baseline RGB-D image matching into an automated viewpoint curriculum that elicits spatial reasoning transferring to general spatial benchmarks.",
+    "arxivId": "2606.03577",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2606.03577",
+      "Code": "https://github.com/aim-uofa/ReasonMatch",
+      "Project": "https://aim-uofa.github.io/reasonmatch/",
+      "Dataset": "https://huggingface.co/datasets/ReasonMatch/ReasonMatch"
+    },
+    "bibtex": "@InProceedings{Zhong_2026_CVPR,\n  author    = {Zhong, Hao and Zhu, Muzhi and Zeng, Shenyan and Li, Anzhou and Chen, Cong and Geng, Hua and Shi, Duochao and Ye, Wentao and Lin, Tao and Chen, Hao and Shen, Chunhua},\n  title     = {Eliciting Complex Spatial Reasoning in MLLMs through Wide-Baseline Matching},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  month     = {June},\n  year      = {2026},\n  pages     = {16768-16778}\n}"
+  },
+  {
+    "id": "zhu2026activeo3",
+    "shortTitle": "ACTIVE-o3",
+    "title": "ACTIVE-o3: Empowering MLLMs with Active Perception via Pure Reinforcement Learning",
+    "authors": [
+      "Muzhi Zhu",
+      "Hao Zhong",
+      "Canyu Zhao",
+      "Zongze Du",
+      "Mingyu Liu",
+      "Zheng Huang",
+      "Anzhou Li",
+      "Hao Chen",
+      "Cheng Zou",
+      "Jingdong Chen",
+      "Ming Yang",
+      "Chunhua Shen"
+    ],
+    "venue": {
+      "name": "ICML",
+      "year": 2026
+    },
+    "status": "peer-reviewed",
+    "role": "Poster",
+    "year": 2026,
+    "tldr": "Teaches an MLLM where to look: it proposes regions to zoom into before answering, trained with pure RL and no supervised trajectories, improving small-object and dense-scene perception.",
+    "arxivId": "2505.21457",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2505.21457",
+      "Code": "https://github.com/aim-uofa/Active-o3",
+      "Project": "https://aim-uofa.github.io/ACTIVE-o3/",
+      "PMLR": "https://proceedings.mlr.press/v306/zhu26bi.html"
+    },
+    "bibtex": "@InProceedings{pmlr-v306-zhu26bi,\n  title     = {ACTIVE-o3: Empowering MLLMs with Active Perception via Pure Reinforcement Learning},\n  author    = {Zhu, Muzhi and Zhong, Hao and Zhao, Canyu and Du, Zongze and Liu, Mingyu and Huang, Zheng and Li, Anzhou and Chen, Hao and Zou, Cheng and Chen, Jingdong and Yang, Ming and Shen, Chunhua},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  pages     = {168080--168109},\n  year      = {2026},\n  volume    = {306},\n  series    = {Proceedings of Machine Learning Research},\n  month     = {06--11 Jul},\n  publisher = {PMLR},\n  url       = {https://proceedings.mlr.press/v306/zhu26bi.html}\n}"
+  },
+  {
+    "id": "jia2026omnijigsaw",
+    "title": "OmniJigsaw: Enhancing Omni-Modal Reasoning via Modality-Orchestrated Reordering",
+    "authors": [
+      "Yiduo Jia",
+      "Muzhi Zhu",
+      "Hao Zhong",
+      "Mingyu Liu",
+      "Yuling Xi",
+      "Hao Chen",
+      "Bin Qin",
+      "Yongjie Yang",
+      "Zhenbo Luo",
+      "Chunhua Shen"
+    ],
+    "venue": {
+      "name": "NeurIPS",
+      "year": 2026
+    },
+    "status": "peer-reviewed",
+    "role": "Poster",
+    "year": 2026,
+    "arxivId": "2604.08209",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2604.08209",
+      "Code": "https://github.com/aim-uofa/OmniJigsaw",
+      "Project": "https://aim-uofa.github.io/OmniJigsaw/",
+      "Dataset": "https://huggingface.co/datasets/zju/OmniJigsaw-8K"
+    },
+    "bibtex": "@inproceedings{jia2026omnijigsaw,\n  title     = {OmniJigsaw: Enhancing Omni-Modal Reasoning via Modality-Orchestrated Reordering},\n  author    = {Yiduo Jia and Muzhi Zhu and Hao Zhong and Mingyu Liu and Yuling Xi and Hao Chen and Bin Qin and Yongjie Yang and Zhenbo Luo and Chunhua Shen},\n  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems},\n  year      = {2026},\n  url       = {https://openreview.net/forum?id=XftlRnCnyu}\n}"
+  },
+  {
+    "id": "huang2026notvla",
+    "title": "NoTVLA: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces",
+    "authors": [
+      "Zheng Huang",
+      "Mingyu Liu",
+      "Xiaoyi Lin",
+      "Muzhi Zhu",
+      "Ye Lin",
+      "Canyu Zhao",
+      "Zongze Du",
+      "Xiaoman Li",
+      "Hao Zhong",
+      "Yiduo Jia",
+      "Hao Chen",
+      "Chunhua Shen"
+    ],
+    "venue": {
+      "name": "NeurIPS",
+      "year": 2026
+    },
+    "status": "peer-reviewed",
+    "role": "Poster",
+    "year": 2026,
+    "arxivId": "2510.03895",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2510.03895"
+    },
+    "bibtex": "@inproceedings{huang2026notvla,\n  title     = {No{TVLA}: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces},\n  author    = {Zheng Huang and Mingyu Liu and Xiaoyi Lin and Muzhi Zhu and Ye Lin and Canyu Zhao and Zongze Du and Xiaoman Li and Hao Zhong and Yiduo Jia and Hao Chen and Chunhua Shen},\n  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems},\n  year      = {2026},\n  url       = {https://openreview.net/forum?id=a0zV7TNKuT}\n}"
+  },
+  {
+    "id": "xi2026metricbench",
+    "title": "Metric-Bench: Exploring In-Context Spatial Metric Reasoning in VLMs for Indoor Scenes",
+    "authors": [
+      "Yuling Xi",
+      "Haokai Zhang",
+      "Muzhi Zhu",
+      "Hao Zhong",
+      "Zongze Du",
+      "Hengyu Zhao",
+      "Chenchen Jing",
+      "Yufei Yin",
+      "Bin Qin",
+      "Yongjie Yang",
+      "Zhenbo Luo",
+      "Hao Chen",
+      "Chunhua Shen"
+    ],
+    "venue": {
+      "name": "ECCV",
+      "year": 2026
+    },
+    "status": "peer-reviewed",
+    "role": "Poster",
+    "year": 2026,
+    "arxivId": "2609.25841",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2609.25841",
+      "Springer": "https://doi.org/10.1007/978-3-032-37429-5_17",
+      "Dataset": "https://huggingface.co/datasets/yulingxi/Metric-Bench"
+    },
+    "bibtex": "@InProceedings{10.1007/978-3-032-37429-5_17,\n  author    = {Xi, Yuling and Zhang, Haokai and Zhu, Muzhi and Zhong, Hao and Du, Zongze and Zhao, Hengyu and Jing, Chenchen and Yin, Yufei and Qin, Bin and Yang, Yongjie and Luo, Zhenbo and Chen, Hao and Shen, Chunhua},\n  editor    = {Favaro, Paolo and Kukelova, Zuzana and Maki, Atsuto and Rohrbach, Anna and Schindler, Konrad and Tombari, Federico},\n  title     = {Metric-Bench: Exploring In-Context Spatial Metric Reasoning in VLMs for Indoor Scenes},\n  booktitle = {Computer Vision -- ECCV 2026},\n  year      = {2026},\n  publisher = {Springer Nature Switzerland},\n  address   = {Cham},\n  pages     = {284--301},\n  isbn      = {978-3-032-37429-5},\n  doi       = {10.1007/978-3-032-37429-5_17}\n}"
+  },
+  {
+    "id": "zhu2026spatialgen",
+    "title": "Exploring Spatial Intelligence from a Generative Perspective",
+    "authors": [
+      "Muzhi Zhu",
+      "Shunyao Jiang",
+      "Huanyi Zheng",
+      "Zekai Luo",
+      "Hao Zhong",
+      "Anzhou Li",
+      "Kaijun Wang",
+      "Jintao Rong",
+      "Yang Liu",
+      "Hao Chen",
+      "Tao Lin",
+      "Chunhua Shen"
+    ],
+    "venue": {
+      "name": "CVPR",
+      "year": 2026
+    },
+    "status": "peer-reviewed",
+    "role": "Poster",
+    "year": 2026,
+    "arxivId": "2604.20570",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2604.20570",
+      "Code": "https://github.com/aim-uofa/GSI-Bench",
+      "Project": "https://aim-uofa.github.io/GSI-Bench/",
+      "Dataset": "https://huggingface.co/datasets/GSI-Bench/GSI-Bench"
+    },
+    "bibtex": "@InProceedings{Zhu_2026_CVPR,\n  author    = {Zhu, Muzhi and Jiang, Shunyao and Zheng, Huanyi and Luo, Zekai and Zhong, Hao and Li, Anzhou and Wang, Kaijun and Rong, Jintao and Liu, Yang and Chen, Hao and Lin, Tao and Shen, Chunhua},\n  title     = {Exploring Spatial Intelligence from a Generative Perspective},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  month     = {June},\n  year      = {2026},\n  pages     = {2582-2592}\n}"
+  },
+  {
+    "id": "luo2026livingswap",
+    "title": "Preserving Source Video Realism: High-Fidelity Face Swapping for Cinematic Quality",
+    "authors": [
+      "Zekai Luo",
+      "Zongze Du",
+      "Zhouhang Zhu",
+      "Hao Zhong",
+      "Muzhi Zhu",
+      "Wen Wang",
+      "Yuling Xi",
+      "Chenchen Jing",
+      "Hao Chen",
+      "Chunhua Shen"
+    ],
+    "venue": {
+      "name": "CVPR",
+      "year": 2026
+    },
+    "status": "peer-reviewed",
+    "role": "Poster",
+    "year": 2026,
+    "arxivId": "2512.07951",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2512.07951",
+      "Project": "https://aim-uofa.github.io/LivingSwap/"
+    },
+    "bibtex": "@InProceedings{Luo_2026_CVPR,\n  author    = {Luo, Zekai and Du, Zongze and Zhu, Zhouhang and Zhong, Hao and Zhu, Muzhi and Wang, Wen and Xi, Yuling and Jing, Chenchen and Chen, Hao and Shen, Chunhua},\n  title     = {Preserving Source Video Realism: High-Fidelity Face Swapping for Cinematic Quality},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  month     = {June},\n  year      = {2026},\n  pages     = {40653-40663}\n}"
+  },
+  {
+    "id": "du2026embodiedbrain",
+    "title": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+    "authors": [
+      "Xinze Du",
+      "Haokai Zhang",
+      "Chi Zhang",
+      "Yunze Zhang",
+      "Zichong Shi",
+      "Linhao Zhong",
+      "Kaijun Wang",
+      "Changtao Miao",
+      "Chenchen Jing",
+      "Yuhang Ding",
+      "Liyang Li",
+      "Muzhi Zhu",
+      "Zhiyue Zhao",
+      "Zongze Du",
+      "Hao Zhong",
+      "Yuling Xi",
+      "Hao Chen",
+      "Chunhua Shen"
+    ],
+    "venue": {
+      "name": "arXiv",
+      "year": 2026
+    },
+    "status": "preprint",
+    "year": 2026,
+    "arxivId": "2611.39655",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2611.39655",
+      "Project": "https://aim-uofa.github.io/EmbodiedBrain/"
+    },
+    "bibtex": "@misc{du2026embodiedbrain3dvisualharness,\n  title         = {EmbodiedBrain: 3D Visual Harness for Embodied Agents},\n  author        = {Xinze Du and Haokai Zhang and Chi Zhang and Yunze Zhang and Zichong Shi and Linhao Zhong and Kaijun Wang and Changtao Miao and Chenchen Jing and Yuhang Ding and Liyang Li and Muzhi Zhu and Zhiyue Zhao and Zongze Du and Hao Zhong and Yuling Xi and Hao Chen and Chunhua Shen},\n  year          = {2026},\n  eprint        = {2611.39655},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.RO},\n  url           = {https://arxiv.org/abs/2611.39655}\n}"
+  },
+  {
+    "id": "jia2026coevowhen",
+    "title": "CoEvoWhen: Policy-Tool Coevolution for Ultra-Long Video Temporal Grounding",
+    "authors": [
+      "Yiduo Jia",
+      "Muzhi Zhu",
+      "Jinchuan Shi",
+      "Hao Zhong",
+      "Yuling Xi",
+      "Ke Liu",
+      "Hao Chen"
+    ],
+    "venue": {
+      "name": "arXiv",
+      "year": 2026
+    },
+    "status": "preprint",
+    "year": 2026,
+    "arxivId": "2609.40048",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2609.40048",
+      "Project": "https://aim-uofa.github.io/CoEvoWhen/",
+      "GitHub": "https://github.com/aim-uofa/CoEvoWhen"
+    },
+    "bibtex": "@misc{jia2026coevowhenpolicytoolcoevolutionultralong,\n  title         = {CoEvoWhen: Policy-Tool Coevolution for Ultra-Long Video Temporal Grounding},\n  author        = {Yiduo Jia and Muzhi Zhu and Jinchuan Shi and Hao Zhong and Yuling Xi and Ke Liu and Hao Chen},\n  year          = {2026},\n  eprint        = {2609.40048},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CV},\n  url           = {https://arxiv.org/abs/2609.40048}\n}"
+  },
+  {
+    "id": "bie2026llada21",
+    "title": "LLaDA2.1: Speeding Up Text Diffusion via Token Editing",
+    "authors": [
+      "Tiwei Bie",
+      "Maosong Cao",
+      "Xiang Cao",
+      "…",
+      "Hao Zhong"
+    ],
+    "authorsSuffix": "et al.",
+    "venue": {
+      "name": "Tech Report",
+      "year": 2026
+    },
+    "status": "tech-report",
+    "year": 2026,
+    "note": "Alphabetical author list (50 contributors); contributed to post-training development.",
+    "arxivId": "2602.08676",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2602.08676",
+      "Code": "https://github.com/inclusionAI/LLaDA2.X",
+      "Models": "https://huggingface.co/collections/inclusionAI/llada21"
+    },
+    "bibtex": "@misc{bie2026llada21speedingtextdiffusion,\n  title         = {LLaDA2.1: Speeding Up Text Diffusion via Token Editing},\n  author        = {Tiwei Bie and Maosong Cao and Xiang Cao and Bingsen Chen and Fuyuan Chen and Kun Chen and Lun Du and Daozhuo Feng and Haibo Feng and Mingliang Gong and Zhuocheng Gong and Yanmei Gu and Jian Guan and Kaiyuan Guan and Hongliang He and Zenan Huang and Juyong Jiang and Zhonghui Jiang and Zhenzhong Lan and Chengxi Li and Jianguo Li and Zehuan Li and Huabin Liu and Lin Liu and Guoshan Lu and Yuan Lu and Yuxin Ma and Xingyu Mou and Zhenxuan Pan and Kaida Qiu and Yuji Ren and Jianfeng Tan and Yiding Tian and Zian Wang and Lanning Wei and Tao Wu and Yipeng Xing and Wentao Ye and Liangyu Zha and Tianze Zhang and Xiaolu Zhang and Junbo Zhao and Da Zheng and Hao Zhong and Wanli Zhong and Jun Zhou and Junlin Zhou and Liwang Zhu and Muzhi Zhu and Yihong Zhuang},\n  year          = {2026},\n  eprint        = {2602.08676},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.LG},\n  url           = {https://arxiv.org/abs/2602.08676}\n}"
+  },
+  {
+    "id": "zhong2025omnir1",
+    "shortTitle": "Omni-R1",
+    "title": "Omni-R1: Reinforcement Learning for Omnimodal Reasoning via Two-System Collaboration",
+    "authors": [
+      "Hao Zhong",
+      "Muzhi Zhu",
+      "Zongze Du",
+      "Zheng Huang",
+      "Canyu Zhao",
+      "Mingyu Liu",
+      "Wen Wang",
+      "Hao Chen",
+      "Chunhua Shen"
+    ],
+    "venue": {
+      "name": "NeurIPS",
+      "year": 2025
+    },
+    "status": "peer-reviewed",
+    "role": "Poster",
+    "year": 2025,
+    "tldr": "Splits omnimodal reasoning into a global reasoning system that selects key frames and rewrites the query, and a detail system operating on high-resolution inputs, coordinated end-to-end with RL.",
+    "arxivId": "2505.20256",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2505.20256",
+      "Code": "https://github.com/aim-uofa/Omni-R1",
+      "Project": "https://aim-uofa.github.io/OmniR1/",
+      "Model": "https://huggingface.co/Haoz0206/Omni-R1"
+    },
+    "bibtex": "@inproceedings{NEURIPS2025_4086fe59,\n  author    = {Zhong, Hao and Zhu, Muzhi and Du, Zongze and Huang, Zheng and Zhao, Canyu and Liu, Mingyu and Wang, Wen and Chen, Hao and Shen, Chunhua},\n  booktitle = {Advances in Neural Information Processing Systems},\n  pages     = {45266--45297},\n  publisher = {Curran Associates, Inc.},\n  title     = {Omni-R1: Reinforcement Learning for Omnimodal Reasoning via Two-System Collaboration},\n  volume    = {38},\n  year      = {2025},\n  doi       = {10.52202/085713-1508},\n  url       = {https://proceedings.neurips.cc/paper_files/paper/2025/hash/4086fe59dc3584708468fba0e459f6a7-Abstract-Conference.html}\n}"
+  },
+  {
+    "id": "chen2025guishepherd",
+    "title": "GUI-Shepherd: Reliable Process Reward and Verification for Long-Sequence GUI Tasks",
+    "authors": [
+      "Cong Chen",
+      "Kaixiang Ji",
+      "Hao Zhong",
+      "Muzhi Zhu",
+      "Anzhou Li",
+      "Guo Gan",
+      "Ziyuan Huang",
+      "Cheng Zou",
+      "Jiajia Liu",
+      "Jingdong Chen",
+      "Hao Chen",
+      "Chunhua Shen"
+    ],
+    "venue": {
+      "name": "arXiv",
+      "year": 2025
+    },
+    "status": "preprint",
+    "year": 2025,
+    "arxivId": "2509.23738",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2509.23738"
+    },
+    "bibtex": "@misc{chen2025guishepherdreliableprocessreward,\n  title         = {GUI-Shepherd: Reliable Process Reward and Verification for Long-Sequence GUI Tasks},\n  author        = {Cong Chen and Kaixiang Ji and Hao Zhong and Muzhi Zhu and Anzhou Li and Guo Gan and Ziyuan Huang and Cheng Zou and Jiajia Liu and Jingdong Chen and Hao Chen and Chunhua Shen},\n  year          = {2025},\n  eprint        = {2509.23738},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.AI},\n  url           = {https://arxiv.org/abs/2509.23738}\n}"
+  }
+]

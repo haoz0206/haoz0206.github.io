@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "Hao Zhong — Multimodal Understanding & RL, Zhejiang University",
+    "description": "Hao Zhong — PhD student at the State Key Lab of CAD&CG, Zhejiang University, working on multimodal understanding, reinforcement learning, and world models.",
+    "ogTitle": "Hao Zhong — Multimodal Understanding & RL",
+    "ogDescription": "PhD student at the State Key Lab of CAD&CG, Zhejiang University, working on multimodal understanding, reinforcement learning, and world models.",
+    "url": "https://me.haoz.uk",
+    "lastmod": "2026-12-11",
+    "ogImage": "https://me.haoz.uk/assets/img/og.png",
+    "jobTitle": "PhD Student in Computer Science and Technology",
+    "affiliation": "Zhejiang University",
+    "knowsAbout": [
+      "Multimodal Understanding",
+      "Reinforcement Learning",
+      "Vision-Language Models",
+      "World Models"
+    ]
+  },
+  "profile": {
+    "name": "Hao Zhong",
+    "zh": "钟好",
+    "email": "haoz0206@zju.edu.cn",
+    "spec": [
+      {
+        "label": "Position",
+        "text": "PhD Student, CS · 2024–"
+      },
+      {
+        "label": "Lab",
+        "text": "State Key Lab of CAD&CG, ZJU"
+      },
+      {
+        "label": "Advisors",
+        "html": "<a href=\"https://cshen.github.io\">Chunhua Shen</a> &amp; <a href=\"https://stan-haochen.github.io\">Hao Chen</a>"
+      },
+      {
+        "label": "Location",
+        "text": "Hangzhou, China"
+      }
+    ],
+    "interests": [
+      "Multimodal Understanding",
+      "Reinforcement Learning",
+      "World Models",
+      "Scalable RL Systems"
+    ],
+    "links": [
+      {
+        "label": "Email",
+        "url": "mailto:haoz0206@zju.edu.cn",
+        "copyValue": "haoz0206@zju.edu.cn"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=TnwXIMQAAAAJ",
+        "sameAs": true
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/haoz0206",
+        "sameAs": true
+      }
+    ]
+  },
+  "bio": {
+    "lead": "I work on <strong>multimodal understanding, reinforcement learning, and world models</strong>.",
+    "paragraphs": [
+      "My research focuses on using reinforcement learning to improve visual perception and cross-modal, spatial reasoning in multimodal models, alongside scalable RL training infrastructure—including post-training for <a href=\"#bie2026llada21\">LLaDA2.1</a>.",
+      "More recently, I have been working on controllable world models and real-time video rendering (<a href=\"#wang2026codeworldmodel20\">Code World Model 2.0</a>)."
+    ]
+  },
+  "education": [
+    {
+      "period": "2024 – present",
+      "role": "PhD Student, Computer Science and Technology",
+      "org": "State Key Lab of CAD&CG, Zhejiang University",
+      "detail": "Advised by Prof. Chunhua Shen and Research Prof. Hao Chen."
+    },
+    {
+      "period": "2020 – 2024",
+      "role": "BS, Computer Science and Technology",
+      "org": "Zhejiang University",
+      "detail": "GPA: 3.84 / 4.00"
+    }
+  ],
+  "colophon": {
+    "note": "State Key Lab of CAD&CG, Zhejiang University · Hangzhou"
+  }
+}
