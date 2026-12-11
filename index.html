@@ -3,131 +3,1249 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hao Zhong — Multimodal Reasoning &amp; RL, Zhejiang University</title>
-  <meta name="description" content="Hao Zhong — PhD student at Zhejiang University working on multimodal reasoning and reinforcement learning." />
+  <title>Hao Zhong — Multimodal Understanding &amp; RL, Zhejiang University</title>
+  <meta name="description" content="Hao Zhong — PhD student at the State Key Lab of CAD&amp;CG, Zhejiang University, working on multimodal understanding, reinforcement learning, and world models." />
   <link rel="canonical" href="https://me.haoz.uk/" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" id="theme-color" content="#f0eee6" />
+  <meta name="theme-color" id="theme-color" content="#ffffff" />
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+  <link rel="me" href="https://scholar.google.com/citations?user=TnwXIMQAAAAJ" />
+  <link rel="me" href="https://github.com/haoz0206" />
 
-  <!-- Open Graph / Twitter (link previews) -->
+  <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Hao Zhong" />
-  <meta property="og:title" content="Hao Zhong — Multimodal Reasoning & RL" />
-  <meta property="og:description" content="PhD student at Zhejiang University working on multimodal reasoning and reinforcement learning." />
+  <meta property="og:title" content="Hao Zhong — Multimodal Understanding &amp; RL" />
+  <meta property="og:description" content="PhD student at the State Key Lab of CAD&amp;CG, Zhejiang University, working on multimodal understanding, reinforcement learning, and world models." />
   <meta property="og:url" content="https://me.haoz.uk/" />
   <meta property="og:image" content="https://me.haoz.uk/assets/img/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Hao Zhong — Multimodal Reasoning & RL" />
-  <meta name="twitter:description" content="PhD student at Zhejiang University working on multimodal reasoning and reinforcement learning." />
+  <meta name="twitter:title" content="Hao Zhong — Multimodal Understanding &amp; RL" />
+  <meta name="twitter:description" content="PhD student at the State Key Lab of CAD&amp;CG, Zhejiang University, working on multimodal understanding, reinforcement learning, and world models." />
   <meta name="twitter:image" content="https://me.haoz.uk/assets/img/og.png" />
 
-  <!-- Structured data: Person -->
+  <!-- Structured data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Hao Zhong",
-    "alternateName": "钟好",
-    "url": "https://me.haoz.uk",
-    "image": "https://me.haoz.uk/assets/img/og.png",
-    "jobTitle": "PhD Student in Computer Science and Technology",
-    "affiliation": { "@type": "CollegeOrUniversity", "name": "Zhejiang University" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Zhejiang University" },
-    "knowsAbout": ["Multimodal Learning", "Reinforcement Learning", "Vision-Language Models", "Vision-Language-Action Models"],
-    "sameAs": [
-      "https://github.com/haoz0206",
-      "https://scholar.google.com/citations?user=TnwXIMQAAAAJ"
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://me.haoz.uk/#person",
+        "name": "Hao Zhong",
+        "alternateName": "钟好",
+        "url": "https://me.haoz.uk",
+        "email": "mailto:haoz0206@zju.edu.cn",
+        "jobTitle": "PhD Student in Computer Science and Technology",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Zhejiang University"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Zhejiang University"
+        },
+        "knowsAbout": [
+          "Multimodal Understanding",
+          "Reinforcement Learning",
+          "Vision-Language Models",
+          "World Models"
+        ],
+        "sameAs": [
+          "https://scholar.google.com/citations?user=TnwXIMQAAAAJ",
+          "https://github.com/haoz0206"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Hao Zhong Publications",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "Code World Model 2.0: Towards Infinite Controllable Video Generation",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Ruoyu Wang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yanming Yang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Jiahao Tian"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Lin Liu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Biao Gong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Guoshan Lu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yiding Tian"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chunhua Shen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zhenzhong Lan"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chi Zhang"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2611.22925"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "Eliciting Complex Spatial Reasoning in MLLMs through Wide-Baseline Matching",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Muzhi Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Shenyan Zeng"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Anzhou Li"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Cong Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hua Geng"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Duochao Shi"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Wentao Ye"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Tao Lin"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chunhua Shen"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2606.03577"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "ACTIVE-o3: Empowering MLLMs with Active Perception via Pure Reinforcement Learning",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Muzhi Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Canyu Zhao"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zongze Du"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Mingyu Liu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zheng Huang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Anzhou Li"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Cheng Zou"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Jingdong Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Ming Yang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chunhua Shen"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2505.21457"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "OmniJigsaw: Enhancing Omni-Modal Reasoning via Modality-Orchestrated Reordering",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Yiduo Jia"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Muzhi Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Mingyu Liu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yuling Xi"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Bin Qin"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yongjie Yang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zhenbo Luo"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chunhua Shen"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2604.08209"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "NoTVLA: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Zheng Huang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Mingyu Liu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Xiaoyi Lin"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Muzhi Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Ye Lin"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Canyu Zhao"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zongze Du"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Xiaoman Li"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yiduo Jia"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chunhua Shen"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2510.03895"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "Metric-Bench: Exploring In-Context Spatial Metric Reasoning in VLMs for Indoor Scenes",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Yuling Xi"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Haokai Zhang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Muzhi Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zongze Du"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hengyu Zhao"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chenchen Jing"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yufei Yin"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Bin Qin"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yongjie Yang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zhenbo Luo"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chunhua Shen"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2609.25841"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "Exploring Spatial Intelligence from a Generative Perspective",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Muzhi Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Shunyao Jiang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Huanyi Zheng"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zekai Luo"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Anzhou Li"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Kaijun Wang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Jintao Rong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yang Liu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Tao Lin"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chunhua Shen"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2604.20570"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "Preserving Source Video Realism: High-Fidelity Face Swapping for Cinematic Quality",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Zekai Luo"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zongze Du"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zhouhang Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Muzhi Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Wen Wang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yuling Xi"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chenchen Jing"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chunhua Shen"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2512.07951"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Xinze Du"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Haokai Zhang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chi Zhang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yunze Zhang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zichong Shi"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Linhao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Kaijun Wang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Changtao Miao"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chenchen Jing"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yuhang Ding"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Liyang Li"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Muzhi Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zhiyue Zhao"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zongze Du"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yuling Xi"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chunhua Shen"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2611.39655"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "CoEvoWhen: Policy-Tool Coevolution for Ultra-Long Video Temporal Grounding",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Yiduo Jia"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Muzhi Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Jinchuan Shi"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yuling Xi"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Ke Liu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Chen"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2609.40048"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "LLaDA2.1: Speeding Up Text Diffusion via Token Editing",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Tiwei Bie"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Maosong Cao"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Xiang Cao"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2602.08676"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "Omni-R1: Reinforcement Learning for Omnimodal Reasoning via Two-System Collaboration",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Muzhi Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zongze Du"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Zheng Huang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Canyu Zhao"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Mingyu Liu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Wen Wang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chunhua Shen"
+                }
+              ],
+              "datePublished": "2025",
+              "url": "https://arxiv.org/abs/2505.20256"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "item": {
+              "@type": "ScholarlyArticle",
+              "name": "GUI-Shepherd: Reliable Process Reward and Verification for Long-Sequence GUI Tasks",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Cong Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Kaixiang Ji"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Zhong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Muzhi Zhu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Anzhou Li"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Guo Gan"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Ziyuan Huang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Cheng Zou"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Jiajia Liu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Jingdong Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hao Chen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Chunhua Shen"
+                }
+              ],
+              "datePublished": "2025",
+              "url": "https://arxiv.org/abs/2509.23738"
+            }
+          }
+        ]
+      }
     ]
   }
   </script>
-  <!-- set theme before paint to avoid flash -->
+
+  <!-- Set theme before paint to avoid flash -->
   <script>
     (function () {
       var q = new URLSearchParams(location.search).get("theme");
       var saved;
       try { saved = localStorage.getItem("theme"); } catch (_) {}
-      var t = ["light", "dark"].includes(q) ? q : saved;
-      if (!["light", "dark"].includes(t)) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      var t = (q === "light" || q === "dark") ? q : saved;
+      if (t !== "light" && t !== "dark") {
+        t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
       document.documentElement.dataset.theme = t;
-      document.getElementById("theme-color").content = t === "dark" ? "#1f1e1b" : "#f0eee6";
+      var m = document.getElementById("theme-color");
+      if (m) m.content = t === "dark" ? "#0f1113" : "#ffffff";
     })();
   </script>
-  <link rel="preload" href="assets/fonts/SourceSerif4-display.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/SourceSerif4-text.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="preload" href="assets/fonts/HankenGrotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/JetBrainsMono-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body id="top">
-  <a class="skip-link" href="#about">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="layout header-inner">
-      <a class="wordmark" href="#top" aria-label="Hao Zhong, home">HZ<span>.</span></a>
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top" aria-label="Hao Zhong, home">Hao Zhong</a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#news">News</a>
-        <a href="#publications">Research</a>
-        <a href="#education">Education</a>
-        <button id="theme-btn" class="theme-btn" type="button" aria-label="Switch to dark theme">
-          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
-          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
-        </button>
+        <a href="#news" data-nav="news">News</a>
+        <a href="#publications" data-nav="publications">Publications</a>
+        <a href="#education" data-nav="education">Education</a>
       </nav>
     </div>
   </header>
 
-  <div class="layout">
-    <main id="main">
-      <section id="about" class="hero" aria-labelledby="profile-name">
-        <h1 id="profile-name"></h1>
-        <div class="row">
-          <div id="profile" class="profile"></div>
-          <div id="about-body" class="prose"></div>
+  <main id="main" tabindex="-1">
+    <section id="about" class="hero" aria-labelledby="profile-name">
+      <div class="shell">
+        <div class="hero-head">
+          <h1 id="profile-name">Hao Zhong<span class="name-zh" lang="zh">钟好</span></h1>
+          <p class="hero-interests" aria-label="Research focus">Multimodal Understanding <span class="sep" aria-hidden="true">/</span> Reinforcement Learning <span class="sep" aria-hidden="true">/</span> World Models <span class="sep" aria-hidden="true">/</span> Scalable RL Systems</p>
         </div>
-      </section>
+        <div class="hero-grid">
+          <div class="hero-bio">
+            <p class="hero-lead">I work on <strong>multimodal understanding, reinforcement learning, and world models</strong>.</p>
+            <p>My research focuses on using reinforcement learning to improve visual perception and cross-modal, spatial reasoning in multimodal models, alongside scalable RL training infrastructure—including post-training for <a href="#bie2026llada21">LLaDA2.1</a>.</p>
+            <p>More recently, I have been working on controllable world models and real-time video rendering (<a href="#wang2026codeworldmodel20">Code World Model 2.0</a>).</p>
+          </div>
+          <aside class="spec-sheet" aria-label="Profile details">
+            <dl class="spec-list">
+              <div class="spec-row"><dt>Position</dt><dd>PhD Student, CS · 2024–</dd></div>
+              <div class="spec-row"><dt>Lab</dt><dd>State Key Lab of CAD&amp;CG, ZJU</dd></div>
+              <div class="spec-row"><dt>Advisors</dt><dd><a href="https://cshen.github.io">Chunhua Shen</a> &amp; <a href="https://stan-haochen.github.io">Hao Chen</a></dd></div>
+              <div class="spec-row"><dt>Location</dt><dd>Hangzhou, China</dd></div>
+            </dl>
+            <ul class="spec-links" aria-label="External profiles and contact">
+              <li><a href="mailto:haoz0206@zju.edu.cn">Email</a><button class="copy-email" type="button" data-copy-text="haoz0206@zju.edu.cn" aria-label="Copy email address">copy</button></li>
+              <li><a href="https://scholar.google.com/citations?user=TnwXIMQAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a></li>
+              <li><a href="https://github.com/haoz0206" target="_blank" rel="noopener">GitHub ↗</a></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-      <section id="news" class="section" aria-labelledby="news-heading">
-        <div class="section-head"><h2 id="news-heading">News</h2></div>
-        <ul id="news-list" class="news"></ul>
-        <details class="older-news">
-          <summary class="chip">Earlier updates
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-          </summary>
-          <ul id="older-news-list" class="news"></ul>
-        </details>
-      </section>
-
-      <section id="publications" class="section" aria-labelledby="research-heading">
+    <section id="news" class="section" aria-labelledby="news-heading">
+      <div class="measure">
         <div class="section-head">
-          <h2 id="research-heading">Selected publications</h2>
-          <a class="head-link" href="#more-publications">More publications
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-          </a>
+          <h2 id="news-heading"><span class="sec-num" aria-hidden="true">01</span>News</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
         </div>
-        <ol id="selected-pubs" class="pubs"></ol>
-      </section>
+        <ul class="news-log">
+          <li><span class="news-date">Nov 2026</span><span class="news-text">Released <a href="#wang2026codeworldmodel20">Code World Model 2.0</a> (<strong>Invoker-Render</strong>) — achieving drift-free, 30-minute real-time streaming gameplay generation for the first time, with code and weights open-sourced.</span></li>
+          <li><span class="news-date">Sep 2026</span><span class="news-text">Two papers accepted to <strong>NeurIPS 2026</strong>: <a href="#jia2026omnijigsaw">OmniJigsaw</a> and <a href="#huang2026notvla">NoTVLA</a>.</span></li>
+          <li><span class="news-date">Jun 2026</span><span class="news-text"><a href="#xi2026metricbench">Metric-Bench</a> accepted to <strong>ECCV 2026</strong>.</span></li>
+          <li><span class="news-date">May 2026</span><span class="news-text"><a href="#zhu2026activeo3">ACTIVE-o3</a> accepted to <strong>ICML 2026</strong>.</span></li>
+          <li><span class="news-date">Feb 2026</span><span class="news-text">Three papers accepted to <strong>CVPR 2026</strong>: <a href="#zhong2026reasonmatch">ReasonMatch</a>, <a href="#zhu2026spatialgen">Exploring Spatial Intelligence from a Generative Perspective</a>, and <a href="#luo2026livingswap">Preserving Source Video Realism</a>.</span></li>
+          <li><span class="news-date">Feb 2026</span><span class="news-text"><a href="#bie2026llada21">LLaDA2.1</a> technical report is out — contributed to its post-training development.</span></li>
+          <li class="year-break"><span class="news-date">Sep 2025</span><span class="news-text"><a href="#zhong2025omnir1">Omni-R1</a> accepted to <strong>NeurIPS 2025</strong>.</span></li>
+        </ul>
 
-      <section id="more-publications" class="section" aria-labelledby="more-heading">
+      </div>
+    </section>
+
+    <section id="publications" class="section" aria-labelledby="publications-heading">
+      <div class="measure">
         <div class="section-head">
-          <h2 id="more-heading">More publications</h2>
-          <a class="head-link" href="https://scholar.google.com/citations?user=TnwXIMQAAAAJ">Google Scholar
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-          </a>
+          <h2 id="publications-heading"><span class="sec-num" aria-hidden="true">02</span>Publications</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
+          <a class="sec-link" href="https://scholar.google.com/citations?user=TnwXIMQAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
         </div>
-        <div id="more-pubs"></div>
-      </section>
+        <div class="pub-groups">
+          <div class="year-group">
+            <div class="year-col" aria-label="Year 2026">2026</div>
+            <ol class="pub-list">
+            <li class="pub has-tldr" id="wang2026codeworldmodel20">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.22925" target="_blank" rel="noopener">Code World Model 2.0: Towards Infinite Controllable Video Generation</a></h3>
+              <p class="pub-authors">Ruoyu Wang, <strong class="me">Hao Zhong</strong>, Yanming Yang, Jiahao Tian, Lin Liu, Biao Gong, Guoshan Lu, Yiding Tian, Chunhua Shen, Zhenzhong Lan, Chi Zhang</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue">arXiv 2026</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2611.22925" target="_blank" rel="noopener">arXiv</a><a class="pub-link" href="https://github.com/inclusionAI/CodeWorldModel" target="_blank" rel="noopener">Code</a><a class="pub-link" href="https://www.inclusion-ai.org/CodeWorldModel/" target="_blank" rel="noopener">Project</a><a class="pub-link" href="https://huggingface.co/inclusionAI/invoker-render-1.0" target="_blank" rel="noopener">Model</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-wang2026codeworldmodel20">BibTeX</button></div>
+              </div>
+              <p class="pub-tldr">Decouples world-state simulation from visual rendering via multi-granularity structural proxies, introducing Invoker-Render and Progressive Forcing—for the first time achieving drift-free, 30-minute real-time streaming gameplay generation.</p>
+              <div class="bibtex-panel" id="bib-wang2026codeworldmodel20" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-wang2026codeworldmodel20-code">Copy</button>
+                </div>
+                <pre id="bib-wang2026codeworldmodel20-code"><code>@misc{wang2026codeworldmodel20,
+  title         = {Code World Model 2.0: Towards Infinite Controllable Video Generation},
+  author        = {Ruoyu Wang and Hao Zhong and Yanming Yang and Jiahao Tian and Lin Liu and Biao Gong and Guoshan Lu and Yiding Tian and Chunhua Shen and Zhenzhong Lan and Chi Zhang},
+  year          = {2026},
+  eprint        = {2611.22925},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2611.22925}
+}</code></pre>
+              </div>
+            </li>
+            <li class="pub has-tldr" id="zhong2026reasonmatch">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2606.03577" target="_blank" rel="noopener">Eliciting Complex Spatial Reasoning in MLLMs through Wide-Baseline Matching</a></h3>
+              <p class="pub-authors"><strong class="me">Hao Zhong</strong>, Muzhi Zhu, Shenyan Zeng, Anzhou Li, Cong Chen, Hua Geng, Duochao Shi, Wentao Ye, Tao Lin, Hao Chen, Chunhua Shen</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue peer">CVPR 2026</span><span class="pub-role">Poster</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2606.03577" target="_blank" rel="noopener">arXiv</a><a class="pub-link" href="https://github.com/aim-uofa/ReasonMatch" target="_blank" rel="noopener">Code</a><a class="pub-link" href="https://aim-uofa.github.io/reasonmatch/" target="_blank" rel="noopener">Project</a><a class="pub-link" href="https://huggingface.co/datasets/ReasonMatch/ReasonMatch" target="_blank" rel="noopener">Dataset</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-zhong2026reasonmatch">BibTeX</button></div>
+              </div>
+              <p class="pub-tldr">Turns wide-baseline RGB-D image matching into an automated viewpoint curriculum that elicits spatial reasoning transferring to general spatial benchmarks.</p>
+              <div class="bibtex-panel" id="bib-zhong2026reasonmatch" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-zhong2026reasonmatch-code">Copy</button>
+                </div>
+                <pre id="bib-zhong2026reasonmatch-code"><code>@InProceedings{Zhong_2026_CVPR,
+  author    = {Zhong, Hao and Zhu, Muzhi and Zeng, Shenyan and Li, Anzhou and Chen, Cong and Geng, Hua and Shi, Duochao and Ye, Wentao and Lin, Tao and Chen, Hao and Shen, Chunhua},
+  title     = {Eliciting Complex Spatial Reasoning in MLLMs through Wide-Baseline Matching},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  month     = {June},
+  year      = {2026},
+  pages     = {16768-16778}
+}</code></pre>
+              </div>
+            </li>
+            <li class="pub has-tldr" id="zhu2026activeo3">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2505.21457" target="_blank" rel="noopener">ACTIVE-o3: Empowering MLLMs with Active Perception via Pure Reinforcement Learning</a></h3>
+              <p class="pub-authors">Muzhi Zhu, <strong class="me">Hao Zhong</strong>, Canyu Zhao, Zongze Du, Mingyu Liu, Zheng Huang, Anzhou Li, Hao Chen, Cheng Zou, Jingdong Chen, Ming Yang, Chunhua Shen</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue peer">ICML 2026</span><span class="pub-role">Poster</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2505.21457" target="_blank" rel="noopener">arXiv</a><a class="pub-link" href="https://github.com/aim-uofa/Active-o3" target="_blank" rel="noopener">Code</a><a class="pub-link" href="https://aim-uofa.github.io/ACTIVE-o3/" target="_blank" rel="noopener">Project</a><a class="pub-link" href="https://proceedings.mlr.press/v306/zhu26bi.html" target="_blank" rel="noopener">PMLR</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-zhu2026activeo3">BibTeX</button></div>
+              </div>
+              <p class="pub-tldr">Teaches an MLLM where to look: it proposes regions to zoom into before answering, trained with pure RL and no supervised trajectories, improving small-object and dense-scene perception.</p>
+              <div class="bibtex-panel" id="bib-zhu2026activeo3" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-zhu2026activeo3-code">Copy</button>
+                </div>
+                <pre id="bib-zhu2026activeo3-code"><code>@InProceedings{pmlr-v306-zhu26bi,
+  title     = {ACTIVE-o3: Empowering MLLMs with Active Perception via Pure Reinforcement Learning},
+  author    = {Zhu, Muzhi and Zhong, Hao and Zhao, Canyu and Du, Zongze and Liu, Mingyu and Huang, Zheng and Li, Anzhou and Chen, Hao and Zou, Cheng and Chen, Jingdong and Yang, Ming and Shen, Chunhua},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  pages     = {168080--168109},
+  year      = {2026},
+  volume    = {306},
+  series    = {Proceedings of Machine Learning Research},
+  month     = {06--11 Jul},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v306/zhu26bi.html}
+}</code></pre>
+              </div>
+            </li>
+            <li class="pub" id="jia2026omnijigsaw">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2604.08209" target="_blank" rel="noopener">OmniJigsaw: Enhancing Omni-Modal Reasoning via Modality-Orchestrated Reordering</a></h3>
+              <p class="pub-authors">Yiduo Jia, Muzhi Zhu, <strong class="me">Hao Zhong</strong>, Mingyu Liu, Yuling Xi, Hao Chen, Bin Qin, Yongjie Yang, Zhenbo Luo, Chunhua Shen</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue peer">NeurIPS 2026</span><span class="pub-role">Poster</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2604.08209" target="_blank" rel="noopener">arXiv</a><a class="pub-link" href="https://github.com/aim-uofa/OmniJigsaw" target="_blank" rel="noopener">Code</a><a class="pub-link" href="https://aim-uofa.github.io/OmniJigsaw/" target="_blank" rel="noopener">Project</a><a class="pub-link" href="https://huggingface.co/datasets/zju/OmniJigsaw-8K" target="_blank" rel="noopener">Dataset</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-jia2026omnijigsaw">BibTeX</button></div>
+              </div>
+              <div class="bibtex-panel" id="bib-jia2026omnijigsaw" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-jia2026omnijigsaw-code">Copy</button>
+                </div>
+                <pre id="bib-jia2026omnijigsaw-code"><code>@inproceedings{jia2026omnijigsaw,
+  title     = {OmniJigsaw: Enhancing Omni-Modal Reasoning via Modality-Orchestrated Reordering},
+  author    = {Yiduo Jia and Muzhi Zhu and Hao Zhong and Mingyu Liu and Yuling Xi and Hao Chen and Bin Qin and Yongjie Yang and Zhenbo Luo and Chunhua Shen},
+  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=XftlRnCnyu}
+}</code></pre>
+              </div>
+            </li>
+            <li class="pub" id="huang2026notvla">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2510.03895" target="_blank" rel="noopener">NoTVLA: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces</a></h3>
+              <p class="pub-authors">Zheng Huang, Mingyu Liu, Xiaoyi Lin, Muzhi Zhu, Ye Lin, Canyu Zhao, Zongze Du, Xiaoman Li, <strong class="me">Hao Zhong</strong>, Yiduo Jia, Hao Chen, Chunhua Shen</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue peer">NeurIPS 2026</span><span class="pub-role">Poster</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2510.03895" target="_blank" rel="noopener">arXiv</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-huang2026notvla">BibTeX</button></div>
+              </div>
+              <div class="bibtex-panel" id="bib-huang2026notvla" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-huang2026notvla-code">Copy</button>
+                </div>
+                <pre id="bib-huang2026notvla-code"><code>@inproceedings{huang2026notvla,
+  title     = {No{TVLA}: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces},
+  author    = {Zheng Huang and Mingyu Liu and Xiaoyi Lin and Muzhi Zhu and Ye Lin and Canyu Zhao and Zongze Du and Xiaoman Li and Hao Zhong and Yiduo Jia and Hao Chen and Chunhua Shen},
+  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=a0zV7TNKuT}
+}</code></pre>
+              </div>
+            </li>
+            <li class="pub" id="xi2026metricbench">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2609.25841" target="_blank" rel="noopener">Metric-Bench: Exploring In-Context Spatial Metric Reasoning in VLMs for Indoor Scenes</a></h3>
+              <p class="pub-authors">Yuling Xi, Haokai Zhang, Muzhi Zhu, <strong class="me">Hao Zhong</strong>, Zongze Du, Hengyu Zhao, Chenchen Jing, Yufei Yin, Bin Qin, Yongjie Yang, Zhenbo Luo, Hao Chen, Chunhua Shen</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue peer">ECCV 2026</span><span class="pub-role">Poster</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2609.25841" target="_blank" rel="noopener">arXiv</a><a class="pub-link" href="https://doi.org/10.1007/978-3-032-37429-5_17" target="_blank" rel="noopener">Springer</a><a class="pub-link" href="https://huggingface.co/datasets/yulingxi/Metric-Bench" target="_blank" rel="noopener">Dataset</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-xi2026metricbench">BibTeX</button></div>
+              </div>
+              <div class="bibtex-panel" id="bib-xi2026metricbench" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-xi2026metricbench-code">Copy</button>
+                </div>
+                <pre id="bib-xi2026metricbench-code"><code>@InProceedings{10.1007/978-3-032-37429-5_17,
+  author    = {Xi, Yuling and Zhang, Haokai and Zhu, Muzhi and Zhong, Hao and Du, Zongze and Zhao, Hengyu and Jing, Chenchen and Yin, Yufei and Qin, Bin and Yang, Yongjie and Luo, Zhenbo and Chen, Hao and Shen, Chunhua},
+  editor    = {Favaro, Paolo and Kukelova, Zuzana and Maki, Atsuto and Rohrbach, Anna and Schindler, Konrad and Tombari, Federico},
+  title     = {Metric-Bench: Exploring In-Context Spatial Metric Reasoning in VLMs for Indoor Scenes},
+  booktitle = {Computer Vision -- ECCV 2026},
+  year      = {2026},
+  publisher = {Springer Nature Switzerland},
+  address   = {Cham},
+  pages     = {284--301},
+  isbn      = {978-3-032-37429-5},
+  doi       = {10.1007/978-3-032-37429-5_17}
+}</code></pre>
+              </div>
+            </li>
+            <li class="pub" id="zhu2026spatialgen">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2604.20570" target="_blank" rel="noopener">Exploring Spatial Intelligence from a Generative Perspective</a></h3>
+              <p class="pub-authors">Muzhi Zhu, Shunyao Jiang, Huanyi Zheng, Zekai Luo, <strong class="me">Hao Zhong</strong>, Anzhou Li, Kaijun Wang, Jintao Rong, Yang Liu, Hao Chen, Tao Lin, Chunhua Shen</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue peer">CVPR 2026</span><span class="pub-role">Poster</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2604.20570" target="_blank" rel="noopener">arXiv</a><a class="pub-link" href="https://github.com/aim-uofa/GSI-Bench" target="_blank" rel="noopener">Code</a><a class="pub-link" href="https://aim-uofa.github.io/GSI-Bench/" target="_blank" rel="noopener">Project</a><a class="pub-link" href="https://huggingface.co/datasets/GSI-Bench/GSI-Bench" target="_blank" rel="noopener">Dataset</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-zhu2026spatialgen">BibTeX</button></div>
+              </div>
+              <div class="bibtex-panel" id="bib-zhu2026spatialgen" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-zhu2026spatialgen-code">Copy</button>
+                </div>
+                <pre id="bib-zhu2026spatialgen-code"><code>@InProceedings{Zhu_2026_CVPR,
+  author    = {Zhu, Muzhi and Jiang, Shunyao and Zheng, Huanyi and Luo, Zekai and Zhong, Hao and Li, Anzhou and Wang, Kaijun and Rong, Jintao and Liu, Yang and Chen, Hao and Lin, Tao and Shen, Chunhua},
+  title     = {Exploring Spatial Intelligence from a Generative Perspective},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  month     = {June},
+  year      = {2026},
+  pages     = {2582-2592}
+}</code></pre>
+              </div>
+            </li>
+            <li class="pub" id="luo2026livingswap">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2512.07951" target="_blank" rel="noopener">Preserving Source Video Realism: High-Fidelity Face Swapping for Cinematic Quality</a></h3>
+              <p class="pub-authors">Zekai Luo, Zongze Du, Zhouhang Zhu, <strong class="me">Hao Zhong</strong>, Muzhi Zhu, Wen Wang, Yuling Xi, Chenchen Jing, Hao Chen, Chunhua Shen</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue peer">CVPR 2026</span><span class="pub-role">Poster</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2512.07951" target="_blank" rel="noopener">arXiv</a><a class="pub-link" href="https://aim-uofa.github.io/LivingSwap/" target="_blank" rel="noopener">Project</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-luo2026livingswap">BibTeX</button></div>
+              </div>
+              <div class="bibtex-panel" id="bib-luo2026livingswap" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-luo2026livingswap-code">Copy</button>
+                </div>
+                <pre id="bib-luo2026livingswap-code"><code>@InProceedings{Luo_2026_CVPR,
+  author    = {Luo, Zekai and Du, Zongze and Zhu, Zhouhang and Zhong, Hao and Zhu, Muzhi and Wang, Wen and Xi, Yuling and Jing, Chenchen and Chen, Hao and Shen, Chunhua},
+  title     = {Preserving Source Video Realism: High-Fidelity Face Swapping for Cinematic Quality},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  month     = {June},
+  year      = {2026},
+  pages     = {40653-40663}
+}</code></pre>
+              </div>
+            </li>
+            <li class="pub" id="du2026embodiedbrain">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.39655" target="_blank" rel="noopener">EmbodiedBrain: 3D Visual Harness for Embodied Agents</a></h3>
+              <p class="pub-authors">Xinze Du, Haokai Zhang, Chi Zhang, Yunze Zhang, Zichong Shi, Linhao Zhong, Kaijun Wang, Changtao Miao, Chenchen Jing, Yuhang Ding, Liyang Li, Muzhi Zhu, Zhiyue Zhao, Zongze Du, <strong class="me">Hao Zhong</strong>, Yuling Xi, Hao Chen, Chunhua Shen</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue">arXiv 2026</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2611.39655" target="_blank" rel="noopener">arXiv</a><a class="pub-link" href="https://aim-uofa.github.io/EmbodiedBrain/" target="_blank" rel="noopener">Project</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-du2026embodiedbrain">BibTeX</button></div>
+              </div>
+              <div class="bibtex-panel" id="bib-du2026embodiedbrain" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-du2026embodiedbrain-code">Copy</button>
+                </div>
+                <pre id="bib-du2026embodiedbrain-code"><code>@misc{du2026embodiedbrain3dvisualharness,
+  title         = {EmbodiedBrain: 3D Visual Harness for Embodied Agents},
+  author        = {Xinze Du and Haokai Zhang and Chi Zhang and Yunze Zhang and Zichong Shi and Linhao Zhong and Kaijun Wang and Changtao Miao and Chenchen Jing and Yuhang Ding and Liyang Li and Muzhi Zhu and Zhiyue Zhao and Zongze Du and Hao Zhong and Yuling Xi and Hao Chen and Chunhua Shen},
+  year          = {2026},
+  eprint        = {2611.39655},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2611.39655}
+}</code></pre>
+              </div>
+            </li>
+            <li class="pub" id="jia2026coevowhen">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2609.40048" target="_blank" rel="noopener">CoEvoWhen: Policy-Tool Coevolution for Ultra-Long Video Temporal Grounding</a></h3>
+              <p class="pub-authors">Yiduo Jia, Muzhi Zhu, Jinchuan Shi, <strong class="me">Hao Zhong</strong>, Yuling Xi, Ke Liu, Hao Chen</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue">arXiv 2026</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2609.40048" target="_blank" rel="noopener">arXiv</a><a class="pub-link" href="https://aim-uofa.github.io/CoEvoWhen/" target="_blank" rel="noopener">Project</a><a class="pub-link" href="https://github.com/aim-uofa/CoEvoWhen" target="_blank" rel="noopener">GitHub</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-jia2026coevowhen">BibTeX</button></div>
+              </div>
+              <div class="bibtex-panel" id="bib-jia2026coevowhen" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-jia2026coevowhen-code">Copy</button>
+                </div>
+                <pre id="bib-jia2026coevowhen-code"><code>@misc{jia2026coevowhenpolicytoolcoevolutionultralong,
+  title         = {CoEvoWhen: Policy-Tool Coevolution for Ultra-Long Video Temporal Grounding},
+  author        = {Yiduo Jia and Muzhi Zhu and Jinchuan Shi and Hao Zhong and Yuling Xi and Ke Liu and Hao Chen},
+  year          = {2026},
+  eprint        = {2609.40048},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2609.40048}
+}</code></pre>
+              </div>
+            </li>
+            <li class="pub" id="bie2026llada21">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2602.08676" target="_blank" rel="noopener">LLaDA2.1: Speeding Up Text Diffusion via Token Editing</a></h3>
+              <p class="pub-authors">Tiwei Bie, Maosong Cao, Xiang Cao, <span class="ellipsis" aria-hidden="true">…</span>, <strong class="me">Hao Zhong</strong> et al.</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue">Tech Report 2026</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2602.08676" target="_blank" rel="noopener">arXiv</a><a class="pub-link" href="https://github.com/inclusionAI/LLaDA2.X" target="_blank" rel="noopener">Code</a><a class="pub-link" href="https://huggingface.co/collections/inclusionAI/llada21" target="_blank" rel="noopener">Models</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-bie2026llada21">BibTeX</button></div>
+              </div>
+              <p class="pub-note">Alphabetical author list (50 contributors); contributed to post-training development.</p>
+              <div class="bibtex-panel" id="bib-bie2026llada21" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-bie2026llada21-code">Copy</button>
+                </div>
+                <pre id="bib-bie2026llada21-code"><code>@misc{bie2026llada21speedingtextdiffusion,
+  title         = {LLaDA2.1: Speeding Up Text Diffusion via Token Editing},
+  author        = {Tiwei Bie and Maosong Cao and Xiang Cao and Bingsen Chen and Fuyuan Chen and Kun Chen and Lun Du and Daozhuo Feng and Haibo Feng and Mingliang Gong and Zhuocheng Gong and Yanmei Gu and Jian Guan and Kaiyuan Guan and Hongliang He and Zenan Huang and Juyong Jiang and Zhonghui Jiang and Zhenzhong Lan and Chengxi Li and Jianguo Li and Zehuan Li and Huabin Liu and Lin Liu and Guoshan Lu and Yuan Lu and Yuxin Ma and Xingyu Mou and Zhenxuan Pan and Kaida Qiu and Yuji Ren and Jianfeng Tan and Yiding Tian and Zian Wang and Lanning Wei and Tao Wu and Yipeng Xing and Wentao Ye and Liangyu Zha and Tianze Zhang and Xiaolu Zhang and Junbo Zhao and Da Zheng and Hao Zhong and Wanli Zhong and Jun Zhou and Junlin Zhou and Liwang Zhu and Muzhi Zhu and Yihong Zhuang},
+  year          = {2026},
+  eprint        = {2602.08676},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2602.08676}
+}</code></pre>
+              </div>
+            </li>
+            </ol>
+          </div>
+          <div class="year-group">
+            <div class="year-col" aria-label="Year 2025">2025</div>
+            <ol class="pub-list">
+            <li class="pub has-tldr" id="zhong2025omnir1">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2505.20256" target="_blank" rel="noopener">Omni-R1: Reinforcement Learning for Omnimodal Reasoning via Two-System Collaboration</a></h3>
+              <p class="pub-authors"><strong class="me">Hao Zhong</strong>, Muzhi Zhu, Zongze Du, Zheng Huang, Canyu Zhao, Mingyu Liu, Wen Wang, Hao Chen, Chunhua Shen</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue peer">NeurIPS 2025</span><span class="pub-role">Poster</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2505.20256" target="_blank" rel="noopener">arXiv</a><a class="pub-link" href="https://github.com/aim-uofa/Omni-R1" target="_blank" rel="noopener">Code</a><a class="pub-link" href="https://aim-uofa.github.io/OmniR1/" target="_blank" rel="noopener">Project</a><a class="pub-link" href="https://huggingface.co/Haoz0206/Omni-R1" target="_blank" rel="noopener">Model</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-zhong2025omnir1">BibTeX</button></div>
+              </div>
+              <p class="pub-tldr">Splits omnimodal reasoning into a global reasoning system that selects key frames and rewrites the query, and a detail system operating on high-resolution inputs, coordinated end-to-end with RL.</p>
+              <div class="bibtex-panel" id="bib-zhong2025omnir1" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-zhong2025omnir1-code">Copy</button>
+                </div>
+                <pre id="bib-zhong2025omnir1-code"><code>@inproceedings{NEURIPS2025_4086fe59,
+  author    = {Zhong, Hao and Zhu, Muzhi and Du, Zongze and Huang, Zheng and Zhao, Canyu and Liu, Mingyu and Wang, Wen and Chen, Hao and Shen, Chunhua},
+  booktitle = {Advances in Neural Information Processing Systems},
+  pages     = {45266--45297},
+  publisher = {Curran Associates, Inc.},
+  title     = {Omni-R1: Reinforcement Learning for Omnimodal Reasoning via Two-System Collaboration},
+  volume    = {38},
+  year      = {2025},
+  doi       = {10.52202/085713-1508},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2025/hash/4086fe59dc3584708468fba0e459f6a7-Abstract-Conference.html}
+}</code></pre>
+              </div>
+            </li>
+            <li class="pub" id="chen2025guishepherd">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2509.23738" target="_blank" rel="noopener">GUI-Shepherd: Reliable Process Reward and Verification for Long-Sequence GUI Tasks</a></h3>
+              <p class="pub-authors">Cong Chen, Kaixiang Ji, <strong class="me">Hao Zhong</strong>, Muzhi Zhu, Anzhou Li, Guo Gan, Ziyuan Huang, Cheng Zou, Jiajia Liu, Jingdong Chen, Hao Chen, Chunhua Shen</p>
+              <div class="pub-meta">
+                <div class="pub-venue-group"><span class="venue">arXiv 2025</span></div>
+                <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2509.23738" target="_blank" rel="noopener">arXiv</a><button class="pub-link bib-toggle" type="button" aria-expanded="false" aria-controls="bib-chen2025guishepherd">BibTeX</button></div>
+              </div>
+              <div class="bibtex-panel" id="bib-chen2025guishepherd" hidden>
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-target="bib-chen2025guishepherd-code">Copy</button>
+                </div>
+                <pre id="bib-chen2025guishepherd-code"><code>@misc{chen2025guishepherdreliableprocessreward,
+  title         = {GUI-Shepherd: Reliable Process Reward and Verification for Long-Sequence GUI Tasks},
+  author        = {Cong Chen and Kaixiang Ji and Hao Zhong and Muzhi Zhu and Anzhou Li and Guo Gan and Ziyuan Huang and Cheng Zou and Jiajia Liu and Jingdong Chen and Hao Chen and Chunhua Shen},
+  year          = {2025},
+  eprint        = {2509.23738},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2509.23738}
+}</code></pre>
+              </div>
+            </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
 
-      <section id="education" class="section" aria-labelledby="education-heading">
-        <div class="section-head"><h2 id="education-heading">Education</h2></div>
-        <div id="education-list"></div>
-      </section>
-    </main>
-    <footer class="foot"><span id="foot-name"></span><a href="#top">Back to top ↑</a></footer>
-  </div>
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="measure">
+        <div class="section-head">
+          <h2 id="education-heading"><span class="sec-num" aria-hidden="true">03</span>Education</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
+        </div>
+        <ol class="edu-list">
+          <li class="edu-row">
+            <span class="edu-period">2024 – present</span>
+            <div class="edu-body">
+              <h3 class="edu-role">PhD Student, Computer Science and Technology</h3>
+              <p class="edu-org">State Key Lab of CAD&amp;CG, Zhejiang University</p>
+              <p class="edu-detail">Advised by Prof. Chunhua Shen and Research Prof. Hao Chen.</p>
+            </div>
+          </li>
+          <li class="edu-row">
+            <span class="edu-period">2020 – 2024</span>
+            <div class="edu-body">
+              <h3 class="edu-role">BS, Computer Science and Technology</h3>
+              <p class="edu-org">Zhejiang University</p>
+              <p class="edu-detail">GPA: 3.84 / 4.00</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Hao Zhong<span class="name-zh" lang="zh">钟好</span></p>
+        <p class="footer-colophon">State Key Lab of CAD&amp;CG, Zhejiang University · Hangzhou</p>
+      </div>
+      <div class="footer-actions">
+        <div class="footer-links">
+          <a href="mailto:haoz0206@zju.edu.cn">Email</a>
+          <a href="https://scholar.google.com/citations?user=TnwXIMQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://github.com/haoz0206" target="_blank" rel="noopener">GitHub</a>
+          <a href="#top">Top ↑</a>
+        </div>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">Dark mode</button>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/enhance.js"></script>
 </body>
 </html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{META_TITLE}}</title>
+  <meta name="description" content="{{META_DESCRIPTION}}" />
+  <link rel="canonical" href="{{CANONICAL_URL}}" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" id="theme-color" content="#ffffff" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+{{REL_ME_LINKS}}
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="{{SITE_NAME}}" />
+  <meta property="og:title" content="{{OG_TITLE}}" />
+  <meta property="og:description" content="{{OG_DESCRIPTION}}" />
+  <meta property="og:url" content="{{CANONICAL_URL}}" />
+  <meta property="og:image" content="{{OG_IMAGE}}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{OG_TITLE}}" />
+  <meta name="twitter:description" content="{{OG_DESCRIPTION}}" />
+  <meta name="twitter:image" content="{{OG_IMAGE}}" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{{JSON_LD}}
+  </script>
+
+  <!-- Set theme before paint to avoid flash -->
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search).get("theme");
+      var saved;
+      try { saved = localStorage.getItem("theme"); } catch (_) {}
+      var t = (q === "light" || q === "dark") ? q : saved;
+      if (t !== "light" && t !== "dark") {
+        t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = t;
+      var m = document.getElementById("theme-color");
+      if (m) m.content = t === "dark" ? "#0f1113" : "#ffffff";
+    })();
+  </script>
+
+  <link rel="preload" href="assets/fonts/HankenGrotesk-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/JetBrainsMono-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top" aria-label="{{SITE_NAME}}, home">{{SITE_NAME}}</a>
+      <nav aria-label="Main navigation">
+        <a href="#news" data-nav="news">News</a>
+        <a href="#publications" data-nav="publications">Publications</a>
+        <a href="#education" data-nav="education">Education</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="about" class="hero" aria-labelledby="profile-name">
+      <div class="shell">
+        <div class="hero-head">
+          <h1 id="profile-name">{{HERO_NAME}}</h1>
+          <p class="hero-interests" aria-label="Research focus">{{HERO_INTERESTS}}</p>
+        </div>
+        <div class="hero-grid">
+          <div class="hero-bio">
+{{HERO_BIO}}
+          </div>
+          <aside class="spec-sheet" aria-label="Profile details">
+            <dl class="spec-list">
+{{SPEC_LIST}}
+            </dl>
+            <ul class="spec-links" aria-label="External profiles and contact">
+{{PROFILE_LINKS}}
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="section" aria-labelledby="news-heading">
+      <div class="measure">
+        <div class="section-head">
+          <h2 id="news-heading"><span class="sec-num" aria-hidden="true">01</span>News</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
+        </div>
+        <ul class="news-log">
+{{NEWS_ITEMS}}
+        </ul>
+{{OLDER_NEWS}}
+      </div>
+    </section>
+
+    <section id="publications" class="section" aria-labelledby="publications-heading">
+      <div class="measure">
+        <div class="section-head">
+          <h2 id="publications-heading"><span class="sec-num" aria-hidden="true">02</span>Publications</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
+          <a class="sec-link" href="{{SCHOLAR_URL}}" target="_blank" rel="noopener">Google Scholar ↗</a>
+        </div>
+        <div class="pub-groups">
+{{PUBLICATION_GROUPS}}
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="measure">
+        <div class="section-head">
+          <h2 id="education-heading"><span class="sec-num" aria-hidden="true">03</span>Education</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
+        </div>
+        <ol class="edu-list">
+{{EDUCATION_ITEMS}}
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">{{FOOTER_NAME}}</p>
+        <p class="footer-colophon">{{COLOPHON}}</p>
+      </div>
+      <div class="footer-actions">
+        <div class="footer-links">
+{{FOOTER_LINKS}}
+          <a href="#top">Top ↑</a>
+        </div>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">Dark mode</button>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/enhance.js"></script>
+</body>
+</html>
